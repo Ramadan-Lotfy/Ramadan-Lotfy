@@ -114,6 +114,8 @@ Heap data structure patterns and LeetCode-style problem solutions — part of an
 | Learn Git 2| Boot.dev |
 | Learn Docker| Boot.dev |
 | Introduction to Python Course | Boot.dev |
+| Learn Functional Programming in Python | Boot.dev |
+
 
 
 
@@ -150,6 +152,10 @@ Heap data structure patterns and LeetCode-style problem solutions — part of an
 
 <a href="https://www.boot.dev/certificates/cbd22e83-93e0-429f-ad3a-6a2b733bbc5e">
   <img src="https://api.boot.dev/v1/static/certificate/cbd22e83-93e0-429f-ad3a-6a2b733bbc5e" alt="Boot.dev Introduction to Python Course certificate" width="450" />
+</a>
+
+<a href="https://www.boot.dev/certificates/fd3d6ba0-a32c-4c50-88eb-0389a428d80b">
+  <img src="https://api.boot.dev/v1/static/certificate/fd3d6ba0-a32c-4c50-88eb-0389a428d80b" alt="Boot.dev Learn Functional Programming in Python certificate" width="450" />
 </a>
 
 ---
