@@ -146,6 +146,8 @@ Heap data structure patterns and LeetCode-style solutions, part of an ongoing DS
 | Learn Docker | [Verify](https://www.boot.dev/certificates/f00083bc-198d-485a-b625-06493daf10f7) |
 | Introduction to Python | [Verify](https://www.boot.dev/certificates/cbd22e83-93e0-429f-ad3a-6a2b733bbc5e) |
 | Learn Functional Programming in Python | [Verify](https://www.boot.dev/certificates/fd3d6ba0-a32c-4c50-88eb-0389a428d80b) |
+| Learn Kubernetes | [Verify](https://www.boot.dev/certificates/be794f21-c352-41fc-b6ec-11136b499411) |
+
 
 ---
 
